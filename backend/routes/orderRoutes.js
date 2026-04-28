@@ -8,10 +8,6 @@ import {
   getAllOrders,
   updateOrderToDelivered,
 } from '../controllers/orderController.js';
-import {
-  createRazorpayOrder,
-  verifyPayment,
-} from '../controllers/paymentController.js';
 
 const router = express.Router();
 router.post('/', protect, createOrder);
